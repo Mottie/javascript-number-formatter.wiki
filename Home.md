@@ -1,5 +1,10 @@
 # Change Log
 
+### V1.1.5 (1/26/2015)
+
+* Change name in bower.json & package.json to "number-format.js".
+* Update readme with installation instructions.
+
 ### v1.1.4 (1/26/2015)
 
 * Add AMD & NodeJS compatibility (UMD). Thanks [MadMG](https://github.com/MadMG)!
