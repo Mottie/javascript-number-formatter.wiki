@@ -1,5 +1,11 @@
 # Change Log
 
+### v1.1.7 (12/16/2015)
+
+* bower.json: remove version number &amp; add ignore entry.
+* Update `format.min.js`.
+* Update dependencies.
+
 ### v1.1.6 (12/16/2015)
 
 * Modify package.json files entry. Fixes [issue #3](https://github.com/Mottie/javascript-number-formatter/issues/3).
