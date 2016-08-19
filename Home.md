@@ -1,5 +1,10 @@
 # Change Log
 
+### v1.1.10 (8/19/2016)
+
+* Update license.
+* Update dependencies & rebuild.
+
 ### v1.1.9 (1/18/2016)
 
 * Update dependencies & version bump.
