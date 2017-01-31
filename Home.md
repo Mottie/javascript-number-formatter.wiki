@@ -1,5 +1,18 @@
 # Change Log
 
+### v1.1.11 (1/31/2017)
+
+* Readme:
+  * Update log.
+  * Add playground link.
+  * Reword note.
+* Meta:
+  * Update dependencies.
+  * Remove GPL portion of the license &amp; update `package.json` entry.
+  * Fix `bower.json` "main" reference.
+* Build:
+  * Fix build process to use the updated `package.json` license format.
+
 ### v1.1.10 (8/19/2016)
 
 * Update license.
