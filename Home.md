@@ -1,6 +1,19 @@
 # Change Log
 
-### v1.1.11 (1/31/2017)
+### v1.1.12 (2018-09-05)
+
+* Core
+  * Different Handling for Negative "-" and Positive "+" Signs. See [pull #11](https://github.com/Mottie/javascript-number-formatter/pull/11); thanks [@hyyan](https://github.com/hyyan)!
+  * Prevent JS error when passing a string.
+* Readme:
+  * Update log.
+* Meta:
+  * Add typescript support. See [pull #8](https://github.com/Mottie/javascript-number-formatter/pull/8); thanks [@chuv](https://github.com/chuv)!
+* Demo:
+  * Fix prettify loading.
+  * Use https. Fixes [issue #13](https://github.com/Mottie/javascript-number-formatter/issues/13).
+
+### v1.1.11 (2017-01-31)
 
 * Readme:
   * Update log.
@@ -13,54 +26,54 @@
 * Build:
   * Fix build process to use the updated `package.json` license format.
 
-### v1.1.10 (8/19/2016)
+### v1.1.10 (2016-08-19)
 
 * Update license.
 * Update dependencies & rebuild.
 
-### v1.1.9 (1/18/2016)
+### v1.1.9 (2016-01-18)
 
 * Update dependencies & version bump.
 
-### v1.1.8 (1/18/2016)
+### v1.1.8 (2016-01-18)
 
 * Fixed bug that caused zero precisions formats to not work with commas as decimal separators. See [pull #4](https://github.com/Mottie/javascript-number-formatter/pull/4); thanks [@AaronHirsch](https://github.com/AaronHirsch)!
 
-### v1.1.7 (12/16/2015)
+### v1.1.7 (2015-12-16)
 
 * bower.json: remove version number &amp; add ignore entry.
 * Update `format.min.js`.
 * Update dependencies.
 
-### v1.1.6 (12/16/2015)
+### v1.1.6 (2015-12-16)
 
 * Modify package.json files entry. Fixes [issue #3](https://github.com/Mottie/javascript-number-formatter/issues/3).
 
-### V1.1.5 (1/26/2015)
+### V1.1.5 (2015-01-26)
 
 * Change name in bower.json & package.json to "number-format.js".
 * Update readme with installation instructions.
 
-### v1.1.4 (1/26/2015)
+### v1.1.4 (2015-01-26)
 
 * Add AMD & NodeJS compatibility (UMD). Thanks [MadMG](https://github.com/MadMG)!
 * Renamed variables & code cleanup to make it more readable.
 
-### v1.1.3 (11/12/2014)
+### v1.1.3 (2014-11-12)
 
 * Fix bower link to point to the production version. Thanks [marcelboettcher](https://github.com/marcelboettcher)!
 * Minor code & demo cleanup.
 
-### v1.1.2 (6/22/2014)
+### v1.1.2 (2014-06-22)
 
 * Remove negative sign from results with a value of zero.
 * Added more examples to demo page.
 
-### v1.1.1 (5/1/2014)
+### v1.1.1 (2014-05-01)
 
 * Various fixes to get Travis builds to work.
 
-### v1.1.0 (5/1/2014)
+### v1.1.0 (2014-05-01)
 
 * Forked a copy of the script on GitHub
 * Clean up
@@ -71,7 +84,7 @@
   * Updated demo with prefix &amp; suffix examples; showing allowed and not-allowed formats.
   * Updated tests
 
-### r2 (v1.0.0) (6/29/2011)
+### r2 (v1.0.0) (2011-06-29)
 
 * Initial development release at https://code.google.com/p/javascript-number-formatter/
 
