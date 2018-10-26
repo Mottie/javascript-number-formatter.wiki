@@ -1,6 +1,6 @@
 # Change Log
 
-### v2.0.0 &ndash; 2.0.3 (2018-10-26)
+### v2.0.0 &ndash; 2.0.4 (2018-10-26)
 
 * Add `ignoreSign` option (modified to `enforeceMaskSign`!).
 * Switch to XO, AVA & rollup.
