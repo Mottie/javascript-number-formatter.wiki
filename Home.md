@@ -1,5 +1,19 @@
 # Change Log
 
+### v2.0.0 &ndash; 2.0.3 (2018-10-26)
+
+* Add `ignoreSign` option (modified to `enforeceMaskSign`!).
+* Switch to XO, AVA & rollup.
+* Meta: Update dot files & remove bower support.
+* Code cleanup & convert to ES2015.
+  * Rename `ignoreSign` to `enforceMaskSign` (default `false`).
+  * Reduce code complexity.
+  * Export as node module.
+  * Update TS with options.
+  * Switch demo to use lib file & highlight valid results.
+* Switch from Grunt to rollup.
+* Switch from IIFE to UMD output.
+
 ### v1.1.12 (2018-09-05)
 
 * Core
