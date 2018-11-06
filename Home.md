@@ -1,5 +1,9 @@
 # Change Log
 
+### V2.0.6 (2018-11-06)
+
+* Trim trailing zeros in mask. Fixes [issue #18](https://github.com/Mottie/javascript-number-formatter/issues/18).
+
 ### v2.0.0 &ndash; 2.0.5 (2018-10-26)
 
 * Add `ignoreSign` option (modified to `enforeceMaskSign`!).
