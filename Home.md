@@ -1,6 +1,16 @@
 # Change Log
 
-### V2.0.6 (2018-11-06)
+### v2.0.7 (2018-11-13)
+
+* Update typescript binding. See [issue #20](https://github.com/Mottie/javascript-number-formatter/issues/20).
+* Fix improper placeholder behavior. Updated Readme with format symbols table. Closes [issue #19](https://github.com/Mottie/javascript-number-formatter/issues/19).
+* Add more tests.
+* Meta:
+  * Update dependencies.
+  * Improve code readability.
+  * Include version in min.js.
+
+### v2.0.6 (2018-11-06)
 
 * Trim trailing zeros in mask. Fixes [issue #18](https://github.com/Mottie/javascript-number-formatter/issues/18).
 
