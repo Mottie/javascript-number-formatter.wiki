@@ -1,5 +1,12 @@
 # Change Log
 
+### v2.0.8 (2019-01-28)
+
+* Created a `format.es5.js` file which should support IE11. See [issue #21](https://github.com/Mottie/javascript-number-formatter/issues/21).
+* Meta:
+  * Added babel to rollup config.
+  * Updated dependencies.
+
 ### v2.0.7 (2018-11-13)
 
 * Update typescript binding. See [issue #20](https://github.com/Mottie/javascript-number-formatter/issues/20).
